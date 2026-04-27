@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/sass/sassc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "sassc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sassc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "38ac85b10686163511b04ebf917ab8e76a875de9e7ef672462b7ceddbb6c8285"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "723539d43b9009218921e63326c39a7f5bec1f5558b02b125a53ca6b92417580"
+        }
+      ],
+      "purl": "pkg:rpm/sassc@3.6.2-1",
+      "type": "library",
+      "version": "3.6.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "608dc9002b45a91d11ed59e352469ecc05e4f58fc1259fc9a9f5b8f0f8348a03"
+        }
+      ],
+      "name": "sassc-3.6.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/sass/sassc/archive/3.6.2/sassc-3.6.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sassc-3.6.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/sass/sassc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "sassc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sassc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "38ac85b10686163511b04ebf917ab8e76a875de9e7ef672462b7ceddbb6c8285"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "723539d43b9009218921e63326c39a7f5bec1f5558b02b125a53ca6b92417580"
+        }
+      ],
+      "purl": "pkg:rpm/sassc@3.6.2-1",
+      "type": "library",
+      "version": "3.6.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

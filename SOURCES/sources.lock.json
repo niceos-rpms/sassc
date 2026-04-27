@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "sassc-3.6.2.tar.gz",
+      "gost12": "030a4bc05ae89eb4ee9166d69a7bf022d330f4eafb30e19fe69a3683021136c2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "sassc-3.6.2.tar.gz",
+      "remote_url": "https://github.com/sass/sassc/archive/3.6.2/sassc-3.6.2.tar.gz",
+      "sha256": "608dc9002b45a91d11ed59e352469ecc05e4f58fc1259fc9a9f5b8f0f8348a03",
+      "size": 26637,
+      "token": "https://github.com/sass/sassc/archive/3.6.2/sassc-3.6.2.tar.gz",
+      "wanted": "sassc-3.6.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "sassc",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.6.2-1",
+    "name": "sassc",
+    "release": "1",
+    "version": "3.6.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "sassc.spec",
+    "gost12": "170f8b92d632edd023e192740d79a15433f2e6a6c5b31e70642d71bf3d9639b4",
+    "preprocessed_sha256": "be336522563f4ef510f7c6acc2913d74f4a0b143d1e69a60a5cb6d71b5327a72",
+    "sha256": "38ac85b10686163511b04ebf917ab8e76a875de9e7ef672462b7ceddbb6c8285"
+  }
+}

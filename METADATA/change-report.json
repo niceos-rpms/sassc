@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "sassc",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.6.2-1",
+        "old": "3.6.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "sassc",
+        "old": "sassc"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.6.2",
+        "old": "3.6.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "sassc-3.6.2.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "38ac85b10686163511b04ebf917ab8e76a875de9e7ef672462b7ceddbb6c8285",
+      "exists_in_core": true,
+      "new_sha256": "38ac85b10686163511b04ebf917ab8e76a875de9e7ef672462b7ceddbb6c8285",
+      "old_lock_sha256": "38ac85b10686163511b04ebf917ab8e76a875de9e7ef672462b7ceddbb6c8285"
+    },
+    "spec_file": "sassc.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "sassc",
+  "run_id": "20260427T175349Z"
+}

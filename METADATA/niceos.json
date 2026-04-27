@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:sass:sassc:*:*:*:*:*:*:*:*",
+      "reason": "github sass/sassc"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:sassc:sassc:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "automake",
+      "gcc-c++",
+      "libsass-devel >= 3.6.2",
+      "libtool",
+      "make"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/sassc@3.6.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "723539d43b9009218921e63326c39a7f5bec1f5558b02b125a53ca6b92417580",
+  "metadata_format": 2,
+  "package_dir": "sassc",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/sassc.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "sassc-3.6.2.tar.gz",
+        "gost12": "030a4bc05ae89eb4ee9166d69a7bf022d330f4eafb30e19fe69a3683021136c2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "sassc-3.6.2.tar.gz",
+        "remote_url": "https://github.com/sass/sassc/archive/3.6.2/sassc-3.6.2.tar.gz",
+        "sha256": "608dc9002b45a91d11ed59e352469ecc05e4f58fc1259fc9a9f5b8f0f8348a03",
+        "size": 26637,
+        "token": "https://github.com/sass/sassc/archive/3.6.2/sassc-3.6.2.tar.gz",
+        "wanted": "sassc-3.6.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.6.2-1",
+    "gost12": "170f8b92d632edd023e192740d79a15433f2e6a6c5b31e70642d71bf3d9639b4",
+    "license": "MIT",
+    "name_tag": "sassc",
+    "preprocessed_sha256": "be336522563f4ef510f7c6acc2913d74f4a0b143d1e69a60a5cb6d71b5327a72",
+    "release": "1",
+    "sha256": "38ac85b10686163511b04ebf917ab8e76a875de9e7ef672462b7ceddbb6c8285",
+    "summary": "Wrapper around libsass to compile CSS stylesheets",
+    "url": "http://github.com/sass/sassc",
+    "version": "3.6.2"
+  },
+  "upstream_hints": {
+    "github": [
+      "sass/sassc"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
